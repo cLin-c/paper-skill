@@ -27,6 +27,8 @@ The overview must answer:
 
 Keep the overview aligned with the pipeline figure and subsection order.
 
+For engineering and robotics methods, a useful section sequence is task definition → state or input construction → core algorithm → task execution. Follow the implemented dependencies. Name what crosses each interface and label the corresponding arrows in the figure. For a parallel architecture, describe where branches join. For a closed loop, identify the feedback signal, where it returns, and when the loop ends. For learning methods, state which inputs are available during training and during deployment.
+
 ## Module contract: Need–Design–Effect
 
 For every substantive module, cover three functions:

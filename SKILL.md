@@ -50,6 +50,8 @@ Build the argument from task/scientific question → capability needed → concr
 
 Explicit author preferences and verified venue requirements take precedence over these stylistic defaults. Preserve scientific meaning and evidence limits. Adapt to method, discovery, or theory papers; do not impose fixed counts of sections, contributions, modules, experiments, or sentences. A paragraph edit stays a paragraph edit. Deliver the requested prose first, with proportional verification notes and author questions outside the manuscript.
 
+For “SCI一区写作框架” or “按写作SOP”, stay within `write` and load the guides for the requested sections. For “逐句标红” or “给我可替换的 LaTeX”, apply the [manuscript revision contract](references/output-contracts.md#manuscript-revision). For “章节占比” or “超页”, load [page budgeting](references/page-budget.md). Add `review` when the user requests a pre-submission review of the revised manuscript.
+
 ### Section-writing selector
 
 | Target | Load |

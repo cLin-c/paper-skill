@@ -25,6 +25,8 @@ Typical questions include:
 4. **Robustness and scope:** perturbations, external data, subgroups, seeds, or alternative settings.
 5. **Failure analysis:** representative errors and boundary conditions.
 
+If the paper claims practical task value, use a downstream task to test whether the upstream metric gain changes that outcome. Report what stays fixed, the success criterion, and successes out of total trials. Include broader generalization or efficiency tests when they support a stated claim.
+
 ## Result paragraph contract
 
 Each paragraph should contain:
@@ -37,6 +39,8 @@ Each paragraph should contain:
 
 Do not describe every table cell. Report the pattern that answers the question, then identify exceptions.
 
+For a result paragraph, move from the difference under the named comparison to the concrete observation in a figure or table, then to the interpretation supported by ablation, theory, or other evidence. Close with the condition, cost, or failure case that matters for interpreting the result.
+
 ## Fairness audit
 
 - same data splits and preprocessing;
@@ -47,6 +51,8 @@ Do not describe every table cell. Report the pattern that answers the question, 
 - statistical tests match the design and assumptions;
 - number of runs/samples and uncertainty reported;
 - negative or contradictory results not hidden.
+
+Distinguish the number of independent objects or scenes from repeats per object or scene and state the aggregation level. Choose the train/test split unit to match the generalization claim and check for shared objects, scenes, or sequences across splits where relevant. Report the group difference and the meaning of uncertainty or error bars when applicable. For reproducibility claims, point to the available data, code, and execution configuration.
 
 ## Ablation logic
 

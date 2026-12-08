@@ -19,6 +19,8 @@ Verify metadata and claim support before drafting. Do not cluster papers solely 
 
 Use individual paper-by-paper descriptions only when a specific design lineage matters.
 
+Close each subsection with the capability and key assumption of its routes on one axis relevant to the paper. Close the section by naming the closest work and the exact condition or capability the existing evidence leaves unresolved. Use that boundary to introduce the present study's question.
+
 ## Contrast dimensions
 
 Prefer exact contrasts:

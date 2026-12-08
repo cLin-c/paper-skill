@@ -39,7 +39,9 @@ State the observation that connects the gap to the method. Introduce the method 
 
 ### P5 — Contributions and evidence preview
 
-Use 2–4 contributions. Each contribution must identify an artifact or finding and its evidence. Do not repeat the Abstract verbatim.
+Use one item per independent contribution. Each item identifies an artifact or finding and its evidence. Align it with the Abstract while giving the reader more detail about what changed. A routine comparison or ablation belongs with the contribution it tests. A new benchmark, protocol, or independent scientific finding can warrant its own item.
+
+For a robotics methods paper, trace one representative operating scenario from the field need to the simultaneous constraints and their observable consequences. Compare the closest approaches under the assumptions that matter in that scenario, then give the design principle and show how the method's stages work together. Separate contribution paragraphs and a roadmap are optional when useful to the reader.
 
 ## Gap validity test
 
@@ -53,6 +55,8 @@ A defensible gap has four fields:
 | Consequence | Why does that limitation matter for the task? |
 
 If the gap relies on “few studies,” establish this through a search, not memory.
+
+If prior work leaves a condition unevaluated, state the missing validation. If evidence shows degradation or failure, name the condition, comparator, and outcome supporting that statement.
 
 ## Contribution test
 

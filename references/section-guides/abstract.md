@@ -11,7 +11,13 @@ Build the abstract from the verified argument model, not from the Introduction's
 5. **Evidence** — named dataset/setting, comparator, metric, and numeric result when supplied.
 6. **Scope** — the strongest conclusion warranted by that evidence.
 
-Use 4–7 sentences unless the venue imposes another structure. Omit a slot only when the study type makes it irrelevant.
+Combine functions to fit the manuscript type and target word limit.
+
+## Five- and six-sentence patterns
+
+For a compact abstract, use **context → specific gap → method and mechanism → primary finding → scoped conclusion**. In a methods paper with distinct mechanism evidence, use **problem and consequence → design principle → linked mechanisms → overall result → evidence for the mechanism → scoped conclusion**. State what one mechanism passes to the next when that dependency explains the method. Use the extra evidence sentence only when the manuscript supports it.
+
+For an empirical study, report the primary result under the named comparison. For theory, give the conclusion with its assumptions. For a benchmark, state the evaluation protocol and the capability it tests. The final sentence carries the scope of that evidence.
 
 ## Three legitimate arcs
 
@@ -31,6 +37,8 @@ relative to [named comparator], under [scope condition].
 ```
 
 If any field is unavailable, mark it. Never manufacture a number to complete the sentence.
+
+When revising an existing abstract, check that the opening names an observable consequence and the method sentence identifies the step changed relative to the closest work. A state-of-the-art claim needs comparable tasks, data, and evaluation protocols against the relevant baselines. Use the supported result against a named comparator and report material trade-offs where the available evidence supports that narrower statement.
 
 ## Compression order
 

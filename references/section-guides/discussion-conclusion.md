@@ -24,6 +24,8 @@ Classify each limitation:
 
 For each limitation, state affected claim, direction of risk, and mitigation or required follow-up.
 
+Where performance degrades or a task fails, identify that condition and the conclusion it limits. Name the next control or test that would resolve the remaining question.
+
 ## Conclusion contract
 
 Use three functions:
