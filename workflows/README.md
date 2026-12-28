@@ -4,6 +4,7 @@ These workflow pages turn paper-skill's benchmarked capabilities into reusable m
 
 | Workflow | Use it for |
 |---|---|
+| [neon-codex-research](neon-codex-research.md) | Opt-in Gemini Neon web drafting, independent Codex checks and targeted revisions |
 | [literature-review](literature-review.md) | Related-work matrix, research-gap extraction, citation roles |
 | [submission-package](submission-package.md) | Final title, abstract, cover letter, declarations, highlights, checklist |
 | [figure-audit](figure-audit.md) | Figure-to-claim alignment, caption revision, missing evidence |

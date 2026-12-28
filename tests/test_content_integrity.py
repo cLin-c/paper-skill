@@ -19,6 +19,16 @@ class ContentIntegrityTest(unittest.TestCase):
                 missing.append(link)
         self.assertEqual(missing, [])
 
+    def test_neon_command_routes_to_bundled_workflow(self):
+        skill = (ROOT / "SKILL.md").read_text(encoding="utf-8")
+        route = "workflows/neon-codex-research.md"
+        self.assertIn("启动双模型科研协同", skill.split("---", 2)[1])
+        self.assertTrue(any("启动双模型科研协同" in line and route in line
+                            for line in skill.splitlines() if line.startswith("|")))
+        workflow = (ROOT / route).read_text(encoding="utf-8")
+        for name in ("browser", "counts", "trial"):
+            self.assertIn(f"../references/neon-codex/{name}.md", workflow)
+
     def test_all_section_guides_are_routed(self):
         skill = (ROOT / "SKILL.md").read_text(encoding="utf-8")
         guides = sorted((ROOT / "references" / "section-guides").glob("*.md"))

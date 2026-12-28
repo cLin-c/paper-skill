@@ -2,6 +2,14 @@
 
 These tools make paper-skill more than a prompt collection. They provide lightweight checks that can run before final submission.
 
+## Paired accuracy checks
+
+```bash
+python -X utf8 tools/verify_counts.py counts.json --places 2
+```
+
+Use the [JSON example and assumptions](../references/neon-codex/counts.md) to compare methods A and B on the same items in disjoint groups. The offline checker reports per-group, pooled and equal-group accuracies, with B minus A in percentage points. It cannot establish statistical significance. It works independently of the [Gemini Neon and Codex workflow](../workflows/neon-codex-research.md).
+
 ## Public Benchmark
 
 ```bash

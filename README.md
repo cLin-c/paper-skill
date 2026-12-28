@@ -1,6 +1,6 @@
 # paper-skill
 
-[项目介绍](#paper-skill) · [AI 提示词](https://clin-c.github.io/paper-skill/ai-prompts/) · [安装指南](docs/installation.md)
+[项目介绍](#paper-skill) · [双模型科研协同](#双模型科研协同) · [AI 提示词](https://clin-c.github.io/paper-skill/ai-prompts/) · [安装指南](docs/installation.md)
 
 > 面向中文科研作者的 evidence-first 英文投稿工作流。
 
@@ -70,6 +70,20 @@ irm https://raw.githubusercontent.com/cLin-c/paper-skill/main/install.ps1 | iex
 ```
 
 Claude Code 等 slash-command 平台可使用 `/paper-skill`。安装器只写入本机已存在的平台目录；若没有检测到平台，则默认安装到 Codex。可选的命令行核验工具需要 Python 3.10+。
+
+## 双模型科研协同
+
+在能操作浏览器的 Codex 中使用，需已登录 Gemini 网页并能选用 **Gemini Neon**。安装 paper-skill 后，无需单独安装第二个技能。可以直接说 **启动双模型科研协同** 并附上任务，也可以显式指定技能。
+
+```text
+$paper-skill 启动双模型科研协同。只把我下面贴出的匿名结果表发给网页版 Gemini Neon。
+请 Neon 起草中文结果段，Codex 独立复算，第二轮让 Neon 针对复核意见返修。
+最后给我一段不超过 150 字的正文，列出仍需补证的结论。
+```
+
+普通写作不会启动网页协同。仅发口令且没有进行中的任务时，Codex 会先检查网页是否可用，等你指定材料。协同会把指定内容发送给 Google，并使用当前账号的模型额度。
+
+想先用虚构数据跑通三轮，可发送 `$paper-skill 启动双模型科研协同，用内置虚构题测试三轮`。详见[协同流程与口令设置](workflows/neon-codex-research.md)、[三轮测试题](references/neon-codex/trial.md)和[本地复算](references/neon-codex/counts.md)。
 
 ## 个人论文写作风格与全文结构
 

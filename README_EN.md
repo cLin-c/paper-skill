@@ -1,6 +1,6 @@
 # paper-skill
 
-[Overview](#paper-skill) · [AI Prompt Library](https://clin-c.github.io/paper-skill/ai-prompts/) · [Installation](docs/installation.md)
+[Overview](#paper-skill) · [Gemini Neon and Codex](#gemini-neon-and-codex) · [AI Prompt Library](https://clin-c.github.io/paper-skill/ai-prompts/) · [Installation](docs/installation.md)
 
 > The evidence-first publication workflow for researchers who draft and think in Chinese.
 
@@ -58,6 +58,19 @@ Use $paper-skill. My source manuscript is Chinese and targets IEEE TRO.
 Build a claim–evidence map before rewriting the abstract. Do not invent missing
 data or references. Finish with verification states and submission blockers.
 ```
+
+## Gemini Neon and Codex
+
+This optional [collaboration workflow](workflows/neon-codex-research.md) ships with paper-skill. It requires Codex browser access and a signed-in Gemini web session with **Gemini Neon** available. Start with `启动双模型科研协同` or request the collaboration explicitly.
+
+```text
+Use $paper-skill to work jointly with Gemini Neon on the web and Codex.
+Share only the anonymized table below. Ask Neon for a Results paragraph.
+Have Codex check the arithmetic independently, then ask Neon to revise
+the flagged claims in the same chat. Return the final paragraph and open questions.
+```
+
+Ordinary writing requests do not start this workflow. Live rounds send the specified material to Google and use the account's quota. To try it without a manuscript, request the [three-round synthetic exercise](references/neon-codex/trial.md). The [accuracy checker](references/neon-codex/counts.md) also runs offline.
 
 ## Personal writing style and manuscript structure
 
