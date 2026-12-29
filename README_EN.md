@@ -61,11 +61,23 @@ data or references. Finish with verification states and submission blockers.
 
 ## Gemini Neon and Codex
 
-![The author limits what can be shared. Neon drafts in the browser, Codex checks the evidence, Neon revises, and Codex checks the revision before merging locally.](assets/neon-codex-workflow.png)
+![Research design → code implementation → experiment execution → cross-checks → manuscript drafting → final review. Debug and rerun failed experiments, then recheck the evidence after revisions.](assets/neon-codex-workflow.png)
 
-Blue steps run in the Gemini web chat. Green steps are handled by Codex. The dashed arrow sends each revision back for an evidence check. Co-writing defaults to two rounds. The three-round exercise also checks whether the final paragraph uses the corrected data and meets its length limit.
+Gemini Neon proposes controls, reviews results and drafts the paper in the browser. Codex implements and tests the code, runs experiments locally and checks claims against the recorded results. The green loop covers debugging and reruns. The blue loop covers evidence checks after revisions. If results already exist, start with the cross-check.
 
 This optional [collaboration workflow](workflows/neon-codex-research.md) ships with paper-skill. It requires Codex browser access and a signed-in Gemini web session with **Gemini Neon** available. Start with `启动双模型科研协同` or request the collaboration explicitly.
+
+**Starting with code and experiments**
+
+```text
+Use $paper-skill with Gemini Neon on the web and Codex. Ask Neon to review
+the baselines and ablations. Have Codex implement and test the code locally,
+run a small pilot, then run the agreed configurations. Share only the anonymized
+question and aggregate metrics with Neon. Keep code, data and logs local.
+Draft the Experiments section with commands, settings, results and any missing runs.
+```
+
+**Starting with existing results**
 
 ```text
 Use $paper-skill to work jointly with Gemini Neon on the web and Codex.
