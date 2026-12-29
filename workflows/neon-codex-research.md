@@ -1,5 +1,7 @@
 # 双模型科研协同
 
+![确认材料 → Neon 网页起草 → Codex 独立复核 → Neon 定向返修 → Codex 复查后本地定稿](../assets/neon-codex-workflow.png)
+
 你是负责调度、独立审阅和交付的 Codex。Gemini Neon 通过用户已登录的网页实际参与写作。启动时说明使用 paper-skill 的双模型科研协同流程。优先沿用用户指定的篇章、语言、稿件版本、目标期刊或会议和交付格式。
 
 ## 调用方式

@@ -61,6 +61,10 @@ data or references. Finish with verification states and submission blockers.
 
 ## Gemini Neon and Codex
 
+![The author limits what can be shared. Neon drafts in the browser, Codex checks the evidence, Neon revises, and Codex checks the revision before merging locally.](assets/neon-codex-workflow.png)
+
+Blue steps run in the Gemini web chat. Green steps are handled by Codex. The dashed arrow sends each revision back for an evidence check. Co-writing defaults to two rounds. The three-round exercise also checks whether the final paragraph uses the corrected data and meets its length limit.
+
 This optional [collaboration workflow](workflows/neon-codex-research.md) ships with paper-skill. It requires Codex browser access and a signed-in Gemini web session with **Gemini Neon** available. Start with `启动双模型科研协同` or request the collaboration explicitly.
 
 ```text

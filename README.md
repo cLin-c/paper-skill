@@ -73,6 +73,10 @@ Claude Code 等 slash-command 平台可使用 `/paper-skill`。安装器只写�
 
 ## 双模型科研协同
 
+![双模型科研协同流程图。先限定发送范围，Gemini Neon 网页起草，Codex 独立核对证据，Neon 定向返修，Codex 复查后在本地合稿。](assets/neon-codex-workflow.png)
+
+图中蓝色步骤在 Gemini 网页完成，绿色步骤由 Codex 负责。虚线表示每次返修后都要回到原始证据复查。常规合写默认两轮，三轮测试额外检查数据更正后的结论和定稿字数。
+
 在能操作浏览器的 Codex 中使用，需已登录 Gemini 网页并能选用 **Gemini Neon**。安装 paper-skill 后，无需单独安装第二个技能。可以直接说 **启动双模型科研协同** 并附上任务，也可以显式指定技能。
 
 ```text
