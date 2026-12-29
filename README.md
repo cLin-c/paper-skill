@@ -79,6 +79,25 @@ Gemini Neon 在网页端设计对照实验、审阅结果并起草论文。Codex
 
 在能操作浏览器的 Codex 中使用，需已登录 Gemini 网页并能选用 **Gemini Neon**。安装 paper-skill 后，无需单独安装第二个技能。可以直接说 **启动双模型科研协同** 并附上任务，也可以显式指定技能。
 
+**投稿前审稿与补实验**
+
+用同一个口令就能进入[双模型审稿流程](references/neon-codex/review.md)。在设计研究、处理实验争议和复审新稿时，按任务选用四项机制。
+
+| 参考项目 | 双模型怎样配合 |
+|---|---|
+| [P-Accept](https://github.com/mikutyan4/P-Accept) | 先选同领域、同任务的论文，交换展示顺序，分别比较贡献价值和证据强度。评测条件不同的结果只作背景参考。 |
+| [Nature Skills](https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-reviewer) | Neon 与 Codex 各自评估原创性、重要性、读者价值、技术可靠性及表达，先保留两份意见，再讨论分歧。 |
+| [PaperJury](https://github.com/Spark-To-Paper-Skills/paperjury) | 逐条列出质疑和反证，裁定为驳回、修订、补实验或请作者确认。 |
+| [ARIS](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) | 经授权后由 Codex 做最小验证，Neon 根据获准分享的结果复审。记录负结果，在缺少新证据或达到上限时停止。 |
+
+```text
+$paper-skill 启动双模型科研协同。对这篇稿件做投稿前审稿，只向 Neon 发送匿名稿和汇总表。
+对标同任务的已发表论文，分别审查创新、实验设计和结论，再逐项裁定争议。
+只交付审稿报告，列明最影响结论的问题和最小补实验方案。不要改稿或运行实验。
+```
+
+如需继续补实验，指定可用代码、数据与计算预算。每次复审都会区分网页实际回复、实验运行与作者确认。参见[虚构问题记录](examples/neon-review.synthetic.json)与[本地核查工具](references/neon-codex/ledger.md)。对标不提供录用概率。
+
 **从代码和实验开始**
 
 ```text

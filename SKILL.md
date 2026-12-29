@@ -27,7 +27,7 @@ Only a direct user command “启动双模型科研协同” or an explicit requ
 
 | Route | Typical requests | Required resources |
 |---|---|---|
-| `neon-codex-research` | 启动双模型科研协同 · Gemini Neon 与 Codex 协作设计研究、实现代码、运行实验、交叉复核、撰写与返修论文 | [workflows/neon-codex-research.md](workflows/neon-codex-research.md) |
+| `neon-codex-research` | 启动双模型科研协同 · Gemini Neon 与 Codex 协作设计研究、实现代码、运行实验、同领域对标、独立审稿、争议裁定、补实验与复审、写作返修 | [workflows/neon-codex-research.md](workflows/neon-codex-research.md) |
 | `paper-system` (`eight-step`) | 论文体系八步：故事线、核心实验、完整实验、中文稿、文献核查、翻译排版、绘图、精简定稿；start or resume any stage | [workflows/paper-system-eight-steps.md](workflows/paper-system-eight-steps.md), then only the selected stage's prompts |
 | `read` | Read, summarize, critique, bilingual notes | [references/paper-writing-prompts.md](references/paper-writing-prompts.md) |
 | `literature` | Search strategy, review, gap map, related work | [workflows/literature-review.md](workflows/literature-review.md), [citation-integrity.md](citation-integrity.md) |
@@ -40,6 +40,8 @@ Only a direct user command “启动双模型科研协同” or an explicit requ
 | `submit` (`submission`) | Cover letter, highlights, declarations, final package | [workflows/submission-package.md](workflows/submission-package.md), [references/output-contracts.md](references/output-contracts.md) |
 | `reporting` | CONSORT, PRISMA, STROBE, ARRIVE, CARE, SPIRIT | [references/reporting-guidelines.md](references/reporting-guidelines.md), [references/verification-policy.md](references/verification-policy.md) |
 | `full-verify` | DOI lookup, journal policy evidence, manuscript/rebuttal consistency | [workflows/full-verification.md](workflows/full-verification.md) |
+
+For an explicitly requested dual-model study or review, apply the [joint review protocol](references/neon-codex/review.md) inside the same collaboration. Preserve any review-only or local-only limits. An ordinary `review` request alone never opts into web collaboration.
 
 For IEEE Transactions on Robotics, also load [references/venues/ieee-tro.md](references/venues/ieee-tro.md). Treat every venue profile as a dated starting point and re-check its official links before submission.
 

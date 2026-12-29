@@ -1,0 +1,163 @@
+{
+  "version": "v1",
+  "cycle": 1,
+  "limit": 3,
+  "changed": true,
+  "scope": "experiment",
+  "target": {
+    "field": "信息检索",
+    "task": "短文本检索",
+    "protocol": "split-A / nDCG@10"
+  },
+  "reports": {
+    "codex": {
+      "version": "v1",
+      "status": "COMPLETE",
+      "originality": "方法组合可辨认，优先权待查。",
+      "importance": "延迟节省量尚未报告。",
+      "audience": "适合检索系统研究者。",
+      "validity": "表 2 缺少同预算的消融组。",
+      "clarity": "摘要未注明指标与数据划分。"
+    },
+    "neon": {
+      "version": "v1",
+      "status": "COMPLETE",
+      "originality": "主要差异是缓存策略。",
+      "importance": "尚未证明效果来自缓存。",
+      "audience": "跨任务的意义尚不确定。",
+      "validity": "质疑表 2 是否缺少基线。",
+      "clarity": "摘要建议写明数据集范围。"
+    }
+  },
+  "peers": [
+    {
+      "id": "P1",
+      "version": "v1",
+      "source": "synthetic:reference-one",
+      "locator": "表 3",
+      "verified": true,
+      "field": "信息检索",
+      "task": "短文本检索",
+      "protocol": "split-A / nDCG@10",
+      "value": [
+        "A",
+        "B"
+      ],
+      "evidence": [
+        "B",
+        "A"
+      ]
+    },
+    {
+      "id": "P2",
+      "version": "v1",
+      "source": "synthetic:reference-two",
+      "locator": "表 4",
+      "verified": true,
+      "field": "信息检索",
+      "task": "短文本检索",
+      "protocol": "split-B / MRR"
+    },
+    {
+      "id": "P3",
+      "version": "v1",
+      "source": "synthetic:reference-three",
+      "locator": "表 1",
+      "verified": true,
+      "field": "信息检索",
+      "task": "短文本检索",
+      "protocol": "split-A / nDCG@10",
+      "value": [
+        "A",
+        "A"
+      ],
+      "evidence": [
+        "TIE",
+        "TIE"
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "id": "E1",
+      "version": "v1",
+      "source": "虚构稿件表 2 第 1 行，BM25，split-A，nDCG@10，0.62",
+      "verified": true
+    },
+    {
+      "id": "E2",
+      "version": "v1",
+      "source": "虚构稿件表 2 第 2 行，完整模型，split-A，nDCG@10，0.68",
+      "verified": true
+    },
+    {
+      "id": "E3",
+      "version": "v1",
+      "source": "虚构稿件附录 A 改动记录，摘要已限定为 split-A 的 nDCG@10",
+      "verified": true
+    }
+  ],
+  "issues": [
+    {
+      "id": "Q1",
+      "location": "表 2",
+      "claim": "保留了基线对照。",
+      "severity": "MAJOR",
+      "objection": "没有报告基线。",
+      "response": "表 2 第一行明确列出 BM25。",
+      "decision": "DISMISS",
+      "basis": [
+        "E1"
+      ],
+      "rationale": "原文直接反驳该质疑，保留原表。"
+    },
+    {
+      "id": "Q2",
+      "location": "摘要第 2 句",
+      "claim": "完整模型在 split-A 上的 nDCG@10 为 0.68。",
+      "severity": "MINOR",
+      "objection": "摘要将单一评测说成普遍提升。",
+      "response": "表 2 只能支持当前数据划分。",
+      "decision": "FIX",
+      "basis": [
+        "E2"
+      ],
+      "rationale": "收窄表述即可。",
+      "closure": {
+        "version": "v1",
+        "change": "补充数据划分和指标。",
+        "evidence": [
+          "E2",
+          "E3"
+        ],
+        "checked_by": [
+          "neon",
+          "codex"
+        ]
+      }
+    },
+    {
+      "id": "Q3",
+      "location": "第 4 节第 1 段",
+      "claim": "增益来自缓存。",
+      "severity": "BLOCKING",
+      "objection": "只比较完整模型与 BM25 并不能分离缓存的作用。",
+      "response": "两个系统的结构也不同，差值不能归因。",
+      "decision": "EXPERIMENT",
+      "basis": [
+        "E1",
+        "E2"
+      ],
+      "rationale": "需要单因素消融，结果可能为负。",
+      "test": "固定 split-A、索引、参数与算力，比较开启和关闭缓存的 nDCG@10 与延迟。若无增益则撤回归因。"
+    }
+  ],
+  "runs": [
+    {
+      "id": "T1",
+      "issue": "Q3",
+      "status": "PLANNED"
+    }
+  ],
+  "synthetic": true
+}

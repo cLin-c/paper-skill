@@ -67,6 +67,20 @@ Gemini Neon proposes controls, reviews results and drafts the paper in the brows
 
 This optional [collaboration workflow](workflows/neon-codex-research.md) ships with paper-skill. It requires Codex browser access and a signed-in Gemini web session with **Gemini Neon** available. Start with `启动双模型科研协同` or request the collaboration explicitly.
 
+**Peer review and follow-up experiments**
+
+The [dual-model review protocol](references/neon-codex/review.md) combines same-field comparisons inspired by P-Accept, five review criteria from Nature Skills, evidence-based dispute resolution inspired by PaperJury and bounded experimental follow-up inspired by ARIS. The two models record their initial findings separately. For each disputed claim, the report identifies the evidence for and against it and the smallest test that could change the conclusion.
+
+```text
+Use $paper-skill with Gemini Neon on the web and Codex for pre-submission review.
+Share only the anonymous draft and aggregate tables. Compare against papers
+with matching tasks and evaluation protocols. Resolve disputed findings,
+list blocking issues and propose the smallest useful follow-up experiments.
+Return a report only. Do not edit the manuscript or run experiments.
+```
+
+With explicit experiment scope and a compute budget, Codex can run the agreed tests and Neon can recheck the permitted results. See the [synthetic example](examples/neon-review.synthetic.json), [offline checker](tools/README.md#dual-model-review) and [design sources](ATTRIBUTIONS.md#dual-model-review). Comparisons do not predict acceptance.
+
 **Starting with code and experiments**
 
 ```text

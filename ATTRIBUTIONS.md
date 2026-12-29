@@ -1,5 +1,16 @@
 # Attributions
 
+## Dual-model review
+
+The [Neon and Codex workflow](references/neon-codex/review.md) and its offline checker were written for paper-skill. These projects informed the design.
+
+- [ARIS](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/tree/main/skills/auto-review-loop) and [its experiment bridge](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/tree/main/skills/experiment-bridge) inspired the sequence of review, targeted experiments and re-review.
+- [Nature Skills, nature-reviewer](https://github.com/Yuan1z0825/nature-skills/tree/main/skills/nature-reviewer) informed the five evaluation criteria and separate first-pass assessments.
+- [PaperJury](https://github.com/Spark-To-Paper-Skills/paperjury) inspired the distinction between actionable concerns, rebutted objections and questions requiring author judgment.
+- [P-Accept](https://github.com/mikutyan4/P-Accept) inspired matched comparison papers, masked excerpts, order checks and separate appraisals of contribution and evidence.
+
+The integration uses two actual model roles, a local evidence record and explicit user limits. It does not install upstream runtimes, bundle upstream prompts or datasets, convene a simulated voting panel, or estimate acceptance probabilities.
+
 ## Research-Paper-Writing-Skills
 
 The section-writing architecture in paper-skill v0.7 was informed by ideas in:

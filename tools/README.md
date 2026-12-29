@@ -2,6 +2,15 @@
 
 These tools make paper-skill more than a prompt collection. They provide lightweight checks that can run before final submission.
 
+## Dual-model review
+
+```bash
+python -X utf8 tools/neon_review.py examples/neon-review.synthetic.json
+python -X utf8 tools/neon_review.py path/to/review.json --strict
+```
+
+The read-only checker validates [review records](../references/neon-codex/ledger.md), compares order-swapped judgments for matched papers, and tracks objections through revisions and experiment runs. It checks the record supplied by the reviewers. It has no network access, never executes commands in that record and cannot authenticate a model response or experiment. Strict mode exits 1 for outstanding work, including the planned ablation in the [synthetic example](../examples/neon-review.synthetic.json). Invalid input exits 2.
+
 ## Paired accuracy checks
 
 ```bash
